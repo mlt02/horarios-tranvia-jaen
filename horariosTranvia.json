@@ -1,0 +1,55 @@
+{
+  "version": "2026-12-provisional-1",
+  "isEstimate": true,
+  "line": {
+    "id": "T1",
+    "name": "Tranvía de Jaén",
+    "headwayMinutesDefault": 10
+  },
+  "stops": [
+    { "id": "plaza-constitucion", "name": "Plaza de la Constitución", "order": 1, "offsetMinFromStart": 0, "lat": 37.7693881168454, "lng": -3.788213663633527 },
+    { "id": "las-batallas", "name": "Las Batallas", "order": 2, "offsetMinFromStart": 2, "lat": 37.7727017024663, "lng": -3.788713835540684 },
+    { "id": "los-perfumes", "name": "Los Perfumes", "order": 3, "offsetMinFromStart": 4, "lat": 37.776665487747636, "lng": -3.789393737198553 },
+    { "id": "estacion-ferrocarril", "name": "Estación de Ferrocarril", "order": 4, "offsetMinFromStart": 6, "lat": 37.77957534119119, "lng": -3.7900467080543128 },
+    { "id": "donantes-sangre", "name": "Donantes de Sangre", "order": 5, "offsetMinFromStart": 8, "lat": 37.77954492211885, "lng": -3.7854721693209332 },
+    { "id": "el-valle", "name": "El Valle", "order": 6, "offsetMinFromStart": 10, "lat": 37.78318786229051, "lng": -3.783779419705243 },
+    { "id": "universidad", "name": "Universidad", "order": 7, "offsetMinFromStart": 13, "lat": 37.78978997965801, "lng": -3.7817042172260336 },
+    { "id": "ciudad-sanitaria", "name": "Ciudad Sanitaria", "order": 8, "offsetMinFromStart": 16, "lat": 37.79534355476245, "lng": -3.7797337891464737 },
+    { "id": "los-olivares", "name": "Los Olivares", "order": 9, "offsetMinFromStart": 18, "lat": 37.79947852142279, "lng": -3.7785163360472516 },
+    { "id": "vaciacostales", "name": "Vaciacostales", "order": 10, "offsetMinFromStart": 20, "lat": 37.80304907343971, "lng": -3.777491905633188 }
+  ],
+  "directions": [
+    { "id": "to-vaciacostales", "label": "Hacia Vaciacostales", "originStopId": "plaza-constitucion" },
+    { "id": "to-constitucion", "label": "Hacia Plaza de la Constitución", "originStopId": "vaciacostales" }
+  ],
+  "daySchedules": {
+    "mon_thu": {
+      "firstDeparture": "06:30",
+      "lastDeparture": "23:00",
+      "headwayMinutes": 10
+    },
+    "fri_and_eve": {
+      "firstDeparture": "06:30",
+      "lastDeparture": "02:00",
+      "nextDayEnd": true,
+      "headwayMinutes": 10
+    },
+    "saturday": {
+      "firstDeparture": "06:30",
+      "lastDeparture": "02:00",
+      "nextDayEnd": true,
+      "headwayMinutes": 10
+    },
+    "sun_holiday": {
+      "firstDeparture": "06:30",
+      "lastDeparture": "23:00",
+      "headwayMinutes": 10
+    }
+  },
+  "specialDates": {
+    "holidays": [],
+    "holidayEves": [],
+    "summerMonths": [7, 8],
+    "notes": "Horarios basados en propuesta de pliego; pendientes de confirmación oficial y ajustes en Semana Santa y Navidad."
+  }
+}

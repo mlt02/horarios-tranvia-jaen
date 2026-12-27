@@ -3,16 +3,16 @@
   "isEstimate": true,
   "line": { "id": "T1", "name": "Tranvía de Jaén", "headwayMinutesDefault": 10 },
   "stops": [
-    { "id": "plaza-constitucion",    "name": "Plaza de la Constitución", "order": 1,  "offsetMinFromStart": 0,  "offsetMinToConstitucion": 14, "lat": 37.7693881168454,   "lng": -3.788213663633527 },
-    { "id": "las-batallas",          "name": "Las Batallas",             "order": 2,  "offsetMinFromStart": 2,  "offsetMinToConstitucion": 12, "lat": 37.7727017024663,   "lng": -3.788713835540684 },
-    { "id": "los-perfumes",          "name": "Los Perfumes",             "order": 3,  "offsetMinFromStart": 4,  "offsetMinToConstitucion": 10, "lat": 37.776665487747636, "lng": -3.789393737198553 },
-    { "id": "estacion-ferrocarril",  "name": "Estación de Ferrocarril",  "order": 4,  "offsetMinFromStart": 5,  "offsetMinToConstitucion": 9,  "lat": 37.77957534119119,  "lng": -3.7900467080543128 },
-    { "id": "donantes-sangre",       "name": "Donantes de Sangre",       "order": 5,  "offsetMinFromStart": 7,  "offsetMinToConstitucion": 7,  "lat": 37.77954492211885,  "lng": -3.7854721693209332 },
-    { "id": "el-valle",              "name": "El Valle",                 "order": 6,  "offsetMinFromStart": 10, "offsetMinToConstitucion": 4,  "lat": 37.78318786229051,  "lng": -3.783779419705243 },
-    { "id": "universidad",           "name": "Universidad",              "order": 7,  "offsetMinFromStart": 11, "offsetMinToConstitucion": 3,  "lat": 37.78978997965801,  "lng": -3.7817042172260336 },
-    { "id": "ciudad-sanitaria",      "name": "Ciudad Sanitaria",         "order": 8,  "offsetMinFromStart": 12, "offsetMinToConstitucion": 2,  "lat": 37.79534355476245,  "lng": -3.7797337891464737 },
-    { "id": "los-olivares",          "name": "Los Olivares",             "order": 9,  "offsetMinFromStart": 13, "offsetMinToConstitucion": 1,  "lat": 37.79947852142279,  "lng": -3.7785163360472516 },
-    { "id": "vaciacostales",         "name": "Vaciacostales",            "order": 10, "offsetMinFromStart": 14, "offsetMinToConstitucion": 0,  "lat": 37.80304907343971,  "lng": -3.777491905633188 }
+    { "id": "plaza-constitucion",   "name": "Plaza de la Constitución", "order": 1,  "offsetMinFromStart": 0,  "offsetMinToConstitucion": 14, "lat": 37.76936856862989, "lng": -3.788204311146057 },
+    { "id": "las-batallas",         "name": "Las Batallas",             "order": 2,  "offsetMinFromStart": 2,  "offsetMinToConstitucion": 12, "lat": 37.77267367831391, "lng": -3.788715895489575 },
+    { "id": "los-perfumes",         "name": "Los Perfumes",             "order": 3,  "offsetMinFromStart": 4,  "offsetMinToConstitucion": 10, "lat": 37.77666018277578, "lng": -3.789388458029036 },
+    { "id": "estacion-ferrocarril", "name": "Estación de Ferrocarril",  "order": 4,  "offsetMinFromStart": 5,  "offsetMinToConstitucion": 9,  "lat": 37.77952169950181, "lng": -3.790035927228301 },
+    { "id": "donantes-sangre",      "name": "Donantes de Sangre",       "order": 5,  "offsetMinFromStart": 7,  "offsetMinToConstitucion": 7,  "lat": 37.77956927757631, "lng": -3.785429084119851 },
+    { "id": "el-valle",             "name": "El Valle",                 "order": 6,  "offsetMinFromStart": 10, "offsetMinToConstitucion": 4,  "lat": 37.78319937967751, "lng": -3.783783650826663 },
+    { "id": "universidad",          "name": "Universidad",              "order": 7,  "offsetMinFromStart": 11, "offsetMinToConstitucion": 3,  "lat": 37.78985371939716, "lng": -3.781655656321485 },
+    { "id": "ciudad-sanitaria",     "name": "Ciudad Sanitaria",         "order": 8,  "offsetMinFromStart": 12, "offsetMinToConstitucion": 2,  "lat": 37.79534036987101, "lng": -3.779714053694319 },
+    { "id": "los-olivares",         "name": "Los Olivares",             "order": 9,  "offsetMinFromStart": 13, "offsetMinToConstitucion": 1,  "lat": 37.79956031245477, "lng": -3.778496737446666 },
+    { "id": "vaciacostales",        "name": "Vaciacostales",            "order": 10, "offsetMinFromStart": 14, "offsetMinToConstitucion": 0,  "lat": 37.80297617836918, "lng": -3.77749860647647 }
   ],
   "directions": [
     { "id": "to-vaciacostales", "label": "Hacia Vaciacostales",            "originStopId": "plaza-constitucion" },
@@ -28,6 +28,6 @@
     "holidays": [],
     "holidayEves": [],
     "summerMonths": [7, 8],
-    "notes": "Tiempos entre paradas tomados del bloque metrogranada_plugins.paradas_info (ti/tv) de tranviajaen.es; en la web cada tramo es simétrico en ida y vuelta. Horario de servicio según tranviajaen.es/horarios. Frecuencia de 10 min estimada (la web no la publica), pendiente de confirmar. Coordenadas propias, no verificadas contra la geometría de la web."
+    "notes": "Tiempos entre paradas tomados del bloque metrogranada_plugins.paradas_info (ti/tv) de tranviajaen.es; en la web cada tramo es simétrico en ida y vuelta. Horario de servicio según tranviajaen.es/horarios. Frecuencia de 10 min estimada (la web no la publica), pendiente de confirmar. Coordenadas tomadas tambieén de la web."
   }
 }
